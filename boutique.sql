@@ -1,0 +1,15 @@
+CREATE DATABASE IF NOT EXISTS boutique;
+
+USE boutique;
+
+CREATE TABLE IF NOT EXISTS produits (
+    id INT PRIMARY KEY AUTO_INCREMENT,
+    nom VARCHAR(100),
+    prix DOUBLE
+);
+
+CREATE TABLE IF NOT EXISTS clients (
+    id INT PRIMARY KEY AUTO_INCREMENT,
+    nom VARCHAR(100),
+    email VARCHAR(150)
+);
